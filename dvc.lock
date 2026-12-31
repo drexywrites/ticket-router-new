@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/raw/tickets.csv
       hash: md5
-      md5: 4a82d2f1640152c8b40dfb876053e7d8
-      size: 85004
+      md5: 755be35bd1701a41d0c4df258e5cae53
+      size: 83606
     - path: src/preprocess.py
       hash: md5
       md5: bdce87036fab3e2a539cb62da03fb9d6
@@ -14,23 +14,23 @@ stages:
     outs:
     - path: data/processed/test.csv
       hash: md5
-      md5: f36971f1fc7eff404a3f0ff21fae4973
-      size: 16646
+      md5: 18af910498414242ae383e73dfc37970
+      size: 16315
     - path: data/processed/train.csv
       hash: md5
-      md5: 545d57502c6643333610f3b68ff55153
-      size: 66563
+      md5: 534bae6fd6c22b204aac791ccd1bddf4
+      size: 65526
   train:
     cmd: python src/train.py
     deps:
     - path: data/processed/test.csv
       hash: md5
-      md5: f36971f1fc7eff404a3f0ff21fae4973
-      size: 16646
+      md5: 18af910498414242ae383e73dfc37970
+      size: 16315
     - path: data/processed/train.csv
       hash: md5
-      md5: 545d57502c6643333610f3b68ff55153
-      size: 66563
+      md5: 534bae6fd6c22b204aac791ccd1bddf4
+      size: 65526
     - path: src/train.py
       hash: md5
       md5: f00998446f3c67f5af9eb8abb801c9df
@@ -38,5 +38,5 @@ stages:
     outs:
     - path: models/ticket_router_model.pkl
       hash: md5
-      md5: 90ef2216cd03c96115bf2f13fb01aa61
-      size: 86636
+      md5: 6e4ed4d232fab10e8fc4a04b739fa78b
+      size: 85404
