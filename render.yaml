@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ticketrouter-mlflow
+    runtime: python
+    plan: free
+    rootDir: deploy/mlflow
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.18"

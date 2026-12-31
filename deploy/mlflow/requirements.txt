@@ -1,0 +1,2 @@
+mlflow[auth]==3.19.0
+waitress==3.0.2
